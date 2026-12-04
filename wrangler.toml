@@ -1,0 +1,8 @@
+name = "doh-proxy"
+main = "index.js"
+compatibility_date = "2026-12-04"
+
+# 如果你有自定义域名，可以在这里取消注释并配置
+# routes = [
+#   { pattern = "doh.yourdomain.com", custom_domain = true }
+# ]
